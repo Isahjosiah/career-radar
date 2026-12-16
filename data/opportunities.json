@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:03:05Z",
+ "updated": "2026-12-16T12:18:34Z",
  "items": [
   {
    "t": "Postdoc",
@@ -172,6 +172,17 @@
    "why": "Grant-writing training for early-career African health researchers. A good first step before a Wellcome or EDCTP application.",
    "note": "The 2026 call has closed. Watch for the 2027 call.",
    "u": "https://africaresearchexcellencefund.org.uk/"
+  },
+  {
+   "t": "Grant",
+   "title": "CFAs: Wallenberg-NTU Presidential Postdoctoral Fellowship",
+   "org": "FundsforNGOs",
+   "d": null,
+   "fit": "High",
+   "why": "The Wallenberg-NTU Presidential Postdoctoral Fellowship offers a unique opportunity for early-career researchers worldwide to conduct independent research at Nanyang Technological University (NTU) in Singapore and a Wallenberg Aut…",
+   "note": "Auto-found on FundsforNGOs. Confirm details on the official page.",
+   "u": "https://www2.fundsforngos.org/cat/cfas-wallenberg-ntu-presidential-postdoctoral-fellowship/",
+   "auto": true
   }
  ]
 }
