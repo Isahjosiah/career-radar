@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:23:40Z",
+ "updated": "2026-12-23T07:08:25Z",
  "items": [
   {
    "t": "Postdoc",
@@ -172,6 +172,17 @@
    "why": "Grant-writing training for early-career African health researchers. A good first step before a Wellcome or EDCTP application.",
    "note": "The 2026 call has closed. Watch for the 2027 call.",
    "u": "https://africaresearchexcellencefund.org.uk/"
+  },
+  {
+   "t": "Grant",
+   "title": "DELTAS Africa Platform Track D AI and Data-Driven Discovery Research",
+   "org": "FundsforNGOs",
+   "d": null,
+   "fit": "Medium",
+   "why": "The Science for Africa Foundation is accepting applications for Track D – AI and Data-Driven Discovery Research under the DELTAS Africa Platform, offering grants of up to US$6 million to African-led consortia advancing knowledge o…",
+   "note": "Auto-found on FundsforNGOs. Confirm details on the official page.",
+   "u": "https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-d-ai-and-data-driven-discovery-research/",
+   "auto": true
   },
   {
    "t": "Grant",
