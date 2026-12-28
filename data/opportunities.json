@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:43:38Z",
+ "updated": "2026-12-28T06:03:41Z",
  "items": [
   {
    "t": "Postdoc",
@@ -172,6 +172,17 @@
    "why": "Grant-writing training for early-career African health researchers. A good first step before a Wellcome or EDCTP application.",
    "note": "The 2026 call has closed. Watch for the 2027 call.",
    "u": "https://africaresearchexcellencefund.org.uk/"
+  },
+  {
+   "t": "Grant",
+   "title": "Call for Proposals: IndiaAI–NCG Cancer AI and Technology Challenge – CATCH 2.0 (India)",
+   "org": "FundsforNGOs",
+   "d": null,
+   "fit": "Medium",
+   "why": "The IndiaAI Mission and National Cancer Grid invite eligible Indian organizations to apply for the Cancer AI and Technology Challenge (CATCH) 2.0 to develop, clinically validate and scale artificial intelligence solutions that imp…",
+   "note": "Auto-found on FundsforNGOs. Confirm details on the official page.",
+   "u": "https://www2.fundsforngos.org/fellowships/call-for-proposals-indiaai-ncg-cancer-ai-and-technology-challenge-catch-2-0-india/",
+   "auto": true
   },
   {
    "t": "Grant",
